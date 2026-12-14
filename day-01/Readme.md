@@ -1,0 +1,7 @@
+- Python installed and verified
+- [x] Created day-01/main.py
+- [x] Variables and data types
+- [x] Conditions
+- [x] Lists and dictionaries
+- [x] Functions
+- [x] Product Catalogue assignment
